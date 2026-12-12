@@ -1,24 +1,24 @@
 class A8e < Formula
   desc "100% offline, stateless local codebase architecture diagram visualizer"
   homepage "https://github.com/pedrohenrikle/a8e"
-  version "1.1.1"
+  version "1.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/pedrohenrikle/a8e/releases/download/v1.1.1/a8e-macos-arm64", using: :nounzip
-      sha256 "43e475cd94bf5b0f9b50e22f4105214371c169866b5b2ffb81ea0111ffee7552"
+      url "https://github.com/pedrohenrikle/a8e/releases/download/v1.2.0/a8e-macos-arm64", using: :nounzip
+      sha256 "ad077d971354cdceb6dfeaab591a5e99f2fff9ed634296f6bc34fbdcf07966d3"
     end
     on_intel do
-      url "https://github.com/pedrohenrikle/a8e/releases/download/v1.1.1/a8e-macos-x64", using: :nounzip
-      sha256 "d65401a900bdd3004cc1593674712429e7fa58349568ca3a95eeb5b0b1875a0b"
+      url "https://github.com/pedrohenrikle/a8e/releases/download/v1.2.0/a8e-macos-x64", using: :nounzip
+      sha256 "753142991e93049b55d5965f2fec8189966be2b4b2439993f520277fbaa58071"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/pedrohenrikle/a8e/releases/download/v1.1.1/a8e-linux-x64", using: :nounzip
-      sha256 "f94b5635057da6da4b567697e176d6cf942bdea332dbc1cec292761c8d97074e"
+      url "https://github.com/pedrohenrikle/a8e/releases/download/v1.2.0/a8e-linux-x64", using: :nounzip
+      sha256 "634e4e6f33982b2f373ae610e4d70e29c45907d2af4dadfb354335a7e35d2435"
     end
   end
 
