@@ -1,20 +1,20 @@
 class A8e < Formula
   desc "100% offline, stateless local codebase architecture diagram visualizer"
   homepage "https://github.com/pedrohenrikle/a8e"
-  version "1.3.1"
+  version "1.3.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/pedrohenrikle/a8e/releases/download/v1.3.1/a8e-macos-arm64", using: :nounzip
-      sha256 "bf31bfacd032b439716b1cf806aa0a25a41111f725a4cb92c4f6f83b6d93c746"
+      url "https://github.com/pedrohenrikle/a8e/releases/download/v1.3.2/a8e-macos-arm64", using: :nounzip
+      sha256 "efaf740078d24e4debaae6f2c1e17204f10f1325fed602a92d1df056c34b0707"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/pedrohenrikle/a8e/releases/download/v1.3.1/a8e-linux-x64", using: :nounzip
-      sha256 "d9fca9d7892a817bb2dae3d95c9c40affdfcd7c64eee90661ed57915d6026ae0"
+      url "https://github.com/pedrohenrikle/a8e/releases/download/v1.3.2/a8e-linux-x64", using: :nounzip
+      sha256 "0a19eb6bcdcbee3e9ef90819553ed420defface02f56a864ad56c94d446f1499"
     end
   end
 
