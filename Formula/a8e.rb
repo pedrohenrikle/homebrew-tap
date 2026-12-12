@@ -7,11 +7,7 @@ class A8e < Formula
   on_macos do
     on_arm do
       url "https://github.com/pedrohenrikle/a8e/releases/download/v1.3.0/a8e-macos-arm64", using: :nounzip
-      sha256 "425f8fe2c1b5b86a21d33735383543ad8d480cf071ed8bcfbd6bb36bc6eb3ce7"
-    end
-    on_intel do
-      url "https://github.com/pedrohenrikle/a8e/releases/download/v1.3.0/a8e-macos-x64", using: :nounzip
-      sha256 "ff3cc356334ea999ceb128d9f9ab7a617c10ac4ab8c2be800424555bee039f50"
+      sha256 "bda49da835ba3af4e904ba0dc7307da2efb3ef922280f8648185ffdcd94a32e0"
     end
   end
 
@@ -23,7 +19,7 @@ class A8e < Formula
   end
 
   def install
-    binary = Dir["a8e-*"].first
+    binary = OS.mac? ? "a8e-macos-arm64" : "a8e-linux-x64"
     bin.install binary => "a8e"
   end
 
